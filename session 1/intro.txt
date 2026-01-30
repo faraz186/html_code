@@ -1,0 +1,32 @@
+what is html?
+
+html stands for (hyper text markup language)
+
+what is markup language?
+
+markup language means tag based language.
+
+also, html is not a programming language but markup langauge.
+
+what is IDE?
+
+IDE (Integrated Development Environment) it gives environment where developers integrate the code and execute it with 
+benefits and supporting tools to make coding easily and fast scalable performance.
+
+vsCode (IDE)
+
+html v5 (current and stable version)
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+Boiler Plate of HTML5
+
+
+<html>
+
+<head></head>
+
+<body></body>
+
+</html>
+
