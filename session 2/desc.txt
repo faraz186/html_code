@@ -1,0 +1,11 @@
+there are 3 types of tags
+
+1) open tag    <h1>, <p>
+
+2) close tag   </h1>,</p>
+
+3) self-closing tag   < />
+
+<br />
+
+<hr />
